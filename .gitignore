@@ -1,0 +1,22 @@
+# Local Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated model outputs
+outputs/
+
+# Local plotting/font caches
+.cache/
+.matplotlib_cache/
+
+# Full downloaded datasets are too large for GitHub
+data/*.csv
+
+# Keep small demo sample data versioned
+!data/sample/
+!data/sample/*.csv
+!data/.gitkeep
+
+# OS/editor clutter
+.DS_Store

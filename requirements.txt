@@ -1,0 +1,12 @@
+pandas
+numpy
+dask
+matplotlib
+seaborn
+umap-learn[plot]
+scipy
+scikit-learn
+tqdm
+xgboost
+shap
+gdown
