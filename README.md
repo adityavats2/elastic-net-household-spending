@@ -4,18 +4,17 @@ This project analyzes household spending and demographic data to model the
 proportion of household income spent on personal insurance and retirement-related
 expenses.
 
-The main contribution in this repository is my Part 2A work: an Elastic Net
-regression pipeline for predicting insurance and retirement spending burden from
-household spending and demographic features.
 
-## My Contribution: Part 2A
+## Contribution:
 
 The primary script is:
 
 - `elastic_net_spending_model.py`
 
 This file contains the cleaned and consolidated version of my Elastic Net
-regression analysis. The workflow:
+regression analysis. 
+
+## Workflow:
 
 1. Loads household spending and demographic datasets.
 2. Merges them on the shared `CODE` key.
@@ -43,10 +42,10 @@ Elastic Net was used because it combines L1 and L2 regularization, allowing the
 model to handle a large number of correlated spending and demographic predictors
 while still producing interpretable coefficients.
 
-## Archived Group/Reference Files
+## Archived Reference Files:
 
 The `archive/` folder contains earlier Colab-exported scripts from other parts
-of the broader group project, plus the original Colab export of my Part 2A work:
+of the broader group project, plus the original Colab export of my Elastic Net model.
 
 - `archive/part_2a.py`: Original Colab-exported version of my Elastic Net
   regression analysis, kept for provenance.
@@ -67,7 +66,7 @@ The project uses two datasets:
 - `data/DemoStats.csv`: demographic statistics.
 
 The full CSV files are treated as local-only data because they are large. They
-are ignored by Git and should be downloaded locally when needed.
+are ignored by Git and should be downloaded locally only when needed.
 
 The datasets are downloaded with:
 
@@ -112,7 +111,7 @@ python elastic_net_spending_model.py
 ```
 
 By default, the script runs in `quick` mode. Quick mode reads a limited number of
-rows from each CSV so the project can be tested locally without scanning the full
+rows from each CSV, so the project can be tested locally without scanning the full
 datasets.
 
 You can also run it explicitly:
@@ -187,6 +186,5 @@ diagonal pattern indicate predictions that are closer to the true target value.
 
 ![Actual vs predicted Elastic Net spending burden](docs/assets/actual_vs_predicted_sample.png)
 
-These sample results are intended to demonstrate that the pipeline runs end to
-end from the versioned sample data. Final model results may differ when running
+These sample results are intended to demonstrate that the pipeline runs end-to-end from the versioned sample data. Final model results may differ when running
 against the full datasets.
